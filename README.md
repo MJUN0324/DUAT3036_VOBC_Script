@@ -22,6 +22,7 @@ A collection of PowerShell scripts designed to support railway maintenance and t
 ├── Syslog/
 |   ├── modules
 |       └── CollectLogs.ps1
+|   ├── Get_VOBC_Syslog_Tool_SCP.ps1
 │   └── Get_VOBC_Syslog_Tool_SFTP.ps1
 │
 └── README.md
@@ -100,7 +101,7 @@ Tests network connectivity between the Passenger Train Network Switches and CBTC
 
 #### Get VOBC Syslog Tool
 
-**Script:** `Syslog/Get_VOBC_Syslog_Tool_SFTP.ps1`
+**Script:** `Syslog/Get_VOBC_Syslog_Tool_SFTP.ps1` `Syslog/Get_VOBC_Syslog_Tool_SCP.ps1`
 
 Collects syslog files from VOBC (Vehicle On-Board Controller) equipment.
 "Require the "modules" folder to execute"
